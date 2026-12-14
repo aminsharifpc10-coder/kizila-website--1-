@@ -119,3 +119,14 @@ footer{text-align:center;background:#232120;color:#d9d2c3;font-size:.88rem;paddi
 @media(max-width:780px){.herologo{margin-bottom:12px}}
 
 .logo img{border-radius:50%}
+
+/* ===== LOGO 2: neat and compact ===== */
+.herologo{display:none}
+.logo{gap:10px;font-size:1.35rem}
+.logo img{width:40px;height:40px;border-radius:50%;box-shadow:none;animation:logoIn .9s cubic-bezier(.2,.9,.3,1.2) backwards}
+.logo:hover img{transform:rotate(360deg)}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:6px 16px 6px 8px}
+.pill:not(:has(img)){padding:6px 16px}
+.pill .pl{width:24px;height:24px;border-radius:50%;object-fit:contain;animation:logoIn 1s cubic-bezier(.2,.9,.3,1.2) .2s backwards}
+.hero{padding-top:84px}
+@media(max-width:780px){.hero{padding-top:52px}.logo{font-size:1.25rem}.logo img{width:36px;height:36px}}
