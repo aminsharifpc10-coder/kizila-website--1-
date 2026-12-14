@@ -107,3 +107,15 @@ footer{text-align:center;background:#232120;color:#d9d2c3;font-size:.88rem;paddi
 .hero .lead{animation:rise .6s 1.3s forwards}.hero .acts{animation:rise .6s 1.45s forwards}
 @media(max-width:780px){.burst{top:150px}.wm .w i{--x:0!important}.wm .tld{transform:translateX(90px) scale(1.4)}}
 @media(prefers-reduced-motion:reduce){.wm,.burst{animation:none}.burst{display:none}.motto{opacity:1;transform:none}}
+
+/* ===== LOGO: bigger and animated ===== */
+.logo img{width:46px;height:46px;object-fit:contain;border-radius:12px;transition:transform .6s cubic-bezier(.2,.9,.3,1.2);animation:logoIn 1s cubic-bezier(.2,.9,.3,1.3) backwards,logoPulse 3.5s ease-in-out 1.4s infinite}
+.logo:hover img{transform:rotate(360deg) scale(1.12)}
+@keyframes logoIn{from{opacity:0;transform:rotate(-270deg) scale(.2)}}
+@keyframes logoPulse{50%{box-shadow:0 0 0 9px color-mix(in srgb,var(--accent) 22%,transparent)}}
+.herologo{display:block;position:relative;margin:0 auto 16px;width:clamp(88px,20vw,130px);height:auto;object-fit:contain;animation:heroLogo 1s cubic-bezier(.2,.9,.25,1.3) backwards,floaty 5s ease-in-out 1.2s infinite}
+@keyframes heroLogo{from{opacity:0;transform:scale(.1) rotate(-200deg)}}
+@keyframes floaty{50%{translate:0 -10px}}
+@media(max-width:780px){.herologo{margin-bottom:12px}}
+
+.logo img{border-radius:50%}

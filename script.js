@@ -1,7 +1,7 @@
 /* ===== EDIT YOUR LINKS HERE ===== */
 const LINKS = {
-  bts:  "https://www.instagram.com/YOUR_BTS_PAGE/",   // BTS of Kizila page
-  main: "https://www.instagram.com/YOUR_KIZILA_PAGE/" // main Kizila page
+  bts:  "https://www.instagram.com/btsofkizila?lqvp=bGVrcHRyNXl4c2Fi",   // BTS of Kizila page
+  main: "https://www.instagram.com/kizila.in?lqvp=MTkyeWZjcGVkNGdjbw==" // main Kizila page
 };
 /* ================================ */
 document.documentElement.classList.add("js");
